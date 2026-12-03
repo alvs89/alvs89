@@ -1,10 +1,10 @@
 ## 💫 About Me
 
-- 🎓 4th-year **BS Computer Science** student (*Intelligent Systems*) at the **Technological Institute of the Philippines – Quezon City**, graduating June 2027.
-- 💻 Focused on building responsive full-stack web apps with **React, Tailwind CSS, Node.js, Express.js, and FastAPI**, and cross-platform mobile apps with **Flutter**.
-- 🧠 Applying machine learning (**scikit-learn, XGBoost**) to practical problems such as agricultural yield forecasting.
-- 🛠️ Strengthening engineering skills through hands-on projects—from database design and RESTful APIs to model training and evaluation.
-- 🚀 Aspiring Software Engineer seeking an **OJT / Internship** opportunity to contribute to real-world systems and gain industry experience.
+- 🎓 **BS Computer Science** student specializing in **Intelligent Systems** at the **Technological Institute of the Philippines – Quezon City** (*Class of 2027*).
+- 💻 Focused on building responsive full-stack web applications (**React, Tailwind CSS, Node.js, Express.js, FastAPI**) and cross-platform mobile apps (**Flutter**).
+- 🧠 Applying machine learning (**scikit-learn, XGBoost**) to real-world problems such as agricultural yield forecasting.
+- 🛠️ Strengthening engineering skills through hands-on projects—from UI/UX and database design to RESTful APIs and model evaluation.
+- 🚀 Aspiring **Software Engineer** open to **collaborations, internships, and developer opportunities** focused on building practical, impactful systems.
 
 ---
 
