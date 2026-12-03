@@ -5,7 +5,6 @@
 - 🤖 Applying machine learning (scikit-learn, XGBoost) to real-world problems like agricultural yield forecasting.
 - 🛠️ Learning through hands-on projects, from database design and REST APIs to model training and evaluation.
 - 🚀 Aspiring Software Engineer or Web Developer, looking for an OJT opportunity to gain practical industry experience.
-- 🌟 I value technical excellence, collaboration, and strong problem-solving.
 
 ## 🚀 Selected Projects
 
@@ -21,16 +20,10 @@ Bilingual (English and Filipino) cross-platform mobile app that supports reading
 Full-stack, mobile-responsive inventory system for multi-branch store operations. It has stock tracking, low-stock alerts, audit logging, PDF reports, and role-based access control.
 **Tech:** React, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, JWT
 
-## 🏆 Awards & Achievements
+## 🏆 Achievements & Seminars
 
 - 🎓 Dean's Academic Scholar — 1st Semester, S.Y. 2026–2027
-- 🏸 1st Runner-Up, Mixed Doubles Badminton — Intercollege Games 2025
-- ✍️ 2nd Place, On-the-Spot Essay Writing Contest — Academic Inter-Department English Competitions 2025
-- 🏸 2nd Place, Badminton Tournament — CCS Days 2024
-
-## 🌐 Socials
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:qajguillermo01@tip.edu.ph)
+- 📚 Seminar: Thesis Writing with Software Development — TIP Quezon City, October 22, 2025
 
 ## 💻 Tech Stack
 
@@ -52,20 +45,18 @@ Full-stack, mobile-responsive inventory system for multi-branch store operations
 
 **Machine Learning**
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-017CEE?style=for-the-badge&logo=xgboost&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-017CEE?style=for-the-badge&logo=xgboost&logoColor=white)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
 
-## 📊 GitHub Stats
-
-![GitHub Metrics](./github-metrics.svg)
+## 📊 GitHub Activity
 
 <p align="center">
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=alvs89&theme=algolia" />
 </p>
 
-## ✍️ Random Dev Quote
+## 📫 Contact
 
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:qajguillermo01@tip.edu.ph) [![GitHub](https://img.shields.io/badge/GitHub-alvs89-121011?logo=github&logoColor=white)](https://github.com/alvs89)
