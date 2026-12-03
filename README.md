@@ -61,6 +61,14 @@ Full-stack, mobile-responsive inventory system for multi-branch store operations
 
 ---
 
+### ✍️ Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+</p>
+
+---
+
 ## 📫 Contact
 
 [![Email](https://img.shields.io/badge/Email-qajguillermo01%40tip.edu.ph-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:qajguillermo01@tip.edu.ph)
