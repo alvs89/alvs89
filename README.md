@@ -60,21 +60,10 @@ Full-stack, mobile-responsive inventory system for multi-branch store operations
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=alvs89&show_icons=true&theme=algolia" />
-  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvs89&layout=compact&theme=algolia" />
-</p>
+![GitHub Metrics](./github-metrics.svg)
 
 <p align="center">
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=alvs89&theme=algolia" />
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/alvs89">
-    <img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=alvs89&theme=radical&margin-w=4" />
-  </a>
 </p>
 
 ## ✍️ Random Dev Quote
