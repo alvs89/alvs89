@@ -1,62 +1,66 @@
 ## 💫 About Me
 
-- 🎓 4th-year Computer Science student (Specialization: Intelligent Systems) at the **Technological Institute of the Philippines – Quezon City**, graduating June 2027.
-- 💻 Full-stack developer who builds responsive web apps with **React, Tailwind CSS, Node.js, Express.js, and FastAPI**, and cross-platform mobile apps with **Flutter**.
-- 🤖 Applying machine learning (scikit-learn, XGBoost) to real-world problems like agricultural yield forecasting.
-- 🛠️ Learning through hands-on projects, from database design and REST APIs to model training and evaluation.
-- 🚀 Aspiring Software Engineer or Web Developer, looking for an OJT opportunity to gain practical industry experience.
+- 🎓 4th-year **BS Computer Science** student (*Intelligent Systems*) at the **Technological Institute of the Philippines – Quezon City**, graduating June 2027.
+- 💻 Focused on building responsive full-stack web apps with **React, Tailwind CSS, Node.js, Express.js, and FastAPI**, and cross-platform mobile apps with **Flutter**.
+- 🧠 Applying machine learning (**scikit-learn, XGBoost**) to practical problems such as agricultural yield forecasting.
+- 🛠️ Strengthening engineering skills through hands-on projects—from database design and RESTful APIs to model training and evaluation.
+- 🚀 Aspiring Software Engineer seeking an **OJT / Internship** opportunity to contribute to real-world systems and gain industry experience.
+
+---
 
 ## 🚀 Selected Projects
 
 ### 🌾 [ANI: Provincial Palay Yield Decision Support System](https://github.com/alvs89/ani-provincial-palay-yield-forecasting)
-Machine learning-based web platform for Philippine provincial palay yield estimation and climate outlook analysis. It uses a quarterly XGBoost forecasting pipeline across 82 provinces, plus weather/drought outlooks and satellite vegetation and farmgate-price analytics from PSA, DOST-PAGASA, and NASA datasets.
+Machine learning-based web platform for Philippine provincial palay (rice) yield estimation and climate outlook analysis. It uses a quarterly XGBoost forecasting pipeline across 82 provinces, plus weather/drought outlooks and satellite vegetation and farmgate-price analytics from PSA, DOST-PAGASA, and NASA datasets.  
 **Tech:** Python, FastAPI, scikit-learn, XGBoost, HTML5, CSS3, JavaScript
 
-### 📖 [KuwentoBuddy: Interactive Reading Companion](https://github.com/alvs89/kuwento_buddy)
-Bilingual (English and Filipino) cross-platform mobile app that supports reading comprehension for Filipino elementary students through a "Read-Think-Continue" workflow. It includes voice narration, customizable avatars, and parent/teacher monitoring.
+### 📘 [KuwentoBuddy: Interactive Reading Companion](https://github.com/alvs89/kuwento_buddy)
+Bilingual (English and Filipino) cross-platform mobile app that supports reading comprehension for Filipino elementary students through a "Read-Think-Continue" workflow. It includes voice narration, customizable avatars, and parent/teacher progress monitoring.  
 **Tech:** Flutter, Dart, Firebase Authentication, Cloud Firestore, Provider
 
-### 🏪 [E.M. Cayetano Store Management System](https://github.com/alvs89/em-cayetano-store-management-system)
-Full-stack, mobile-responsive inventory system for multi-branch store operations. It has stock tracking, low-stock alerts, audit logging, PDF reports, and role-based access control.
+### 🏬 [E.M. Cayetano Store Management System](https://github.com/alvs89/em-cayetano-store-management-system)
+Full-stack, mobile-responsive inventory system for multi-branch store operations. Includes stock-in and stock-out tracking, low-stock alerts, audit logging, PDF reporting, and role-based access control.  
 **Tech:** React, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, JWT
+
+---
 
 ## 🏆 Achievements & Seminars
 
-- 🎓 Dean's Academic Scholar — 1st Semester, S.Y. 2026–2027
-- 📚 Seminar: Thesis Writing with Software Development — TIP Quezon City, October 22, 2025
+- 🎓 **Dean's Academic Scholar** — 1st Semester, S.Y. 2026–2027
+- 📚 **Seminar:** Thesis Writing with Software Development — TIP Quezon City, October 22, 2025
+
+---
 
 ## 💻 Tech Stack
 
-**Languages**
+**Languages**  
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffdd54) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**Frontend**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-**Frontend**
+**Backend & Databases**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/Postgres-316192?style=flat-square&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-a08021?style=flat-square&logo=firebase&logoColor=ffcd34)
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+**Mobile**  
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-**Backend & Databases**
+**Machine Learning**  
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square)
 
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
+**Tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
-**Mobile**
-
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-
-**Machine Learning**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-017CEE?style=for-the-badge&logo=xgboost&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
+---
 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=alvs89&theme=algolia" />
+  <img src="https://streak-stats.demolab.com?user=alvs89&theme=tokyonight&hide_border=false" alt="Alvin's GitHub Streak" />
 </p>
+
+---
 
 ## 📫 Contact
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:qajguillermo01@tip.edu.ph) [![GitHub](https://img.shields.io/badge/GitHub-alvs89-121011?logo=github&logoColor=white)](https://github.com/alvs89)
+[![Email](https://img.shields.io/badge/Email-qajguillermo01%40tip.edu.ph-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:qajguillermo01@tip.edu.ph)
