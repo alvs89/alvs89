@@ -71,4 +71,4 @@ Full-stack, mobile-responsive inventory system for multi-branch store operations
 
 ## 📫 Contact
 
-[![Email](https://img.shields.io/badge/Email-qajguillermo01%40tip.edu.ph-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:qajguillermo01@tip.edu.ph)
+[![Email](https://img.shields.io/badge/Email-alvinguillermo589@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:qajguillermo01@tip.edu.ph)
